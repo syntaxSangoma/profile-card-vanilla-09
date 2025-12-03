@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap');
+
+/* || REST */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* || VARIABLES */
+:root {
+    /* COLORS */
+    --MAIN-BG: #19A1AE;
+    --CARD-BG: #FFF;
+    --NAME-CLR: #2E3349;
+    --VALUE-CLR: #2E3349;
+    --AGE-CLR: #6B7082;
+    --LOCATION-CLR: #6B7082;
+    --LABEL-CLR: #6B7082;
+    --LINE-BG: #E8E9EC;
+    --PROFILE-PIC-STROKE-CLR: #FFF;
+
+    /* SHADOWS */
+    --CARD-SHADOW: 0px 50px 100px -20px hsla(197, 84%, 20%, 0.5048);
+
+    /* TYPOGRAPHY */
+    --FF: "Kumbh Sans", sans-serif;
+
+    --NAME-SHARED: bold 1.125rem var(--FF);
+    --AGE-SHARED: normal 1.125rem var(--FF);
+    --LOCATION-SHARED: normal .875rem var(--FF);
+    --VALUE-SHARED: bold 1.125rem var(--FF);
+    --LABEL-SHARED: normal .625rem var(--FF);
+}
+
+/* || UTILITY CLASSES */
+.offscreen {
+    position: absolute;
+    left: -10000px;
+}
+
+.nowrap {
+    white-space: nowrap;
+}
+
+.center {
+    text-align: center;
+}
+
+.responsive-image {
+    display: none;
+}
+
+/* MOBILE FIRST DESIGN */
+/* || GENERAL STYLES */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    max-width: 100%;
+    overflow-x: hidden;
+    background-color: var(--MAIN-BG);
+    display: grid;
+    place-content: center;
+
+    background-image: url("./images/bg-pattern-top.svg"), url("./images/bg-pattern-bottom.svg");
+    background-size: 622px 621px, 622px 621px;
+    background-repeat: no-repeat, no-repeat;
+    background-position: -410px -355px, 165px 357px;
+}
+
+h1,
+h2 {
+    margin: 0;
+    padding: 0;
+    font-size: inherit;
+    font-weight: normal;
+}
+
+/* || PROFILE-CARD */
+.profile-card {
+    width: 326px;
+    min-height: 374px;
+    background-color: var(--CARD-BG);
+    box-shadow: var(--CARD-SHADOW);
+    overflow: hidden;
+    border-radius: 15px;
+    margin: auto 1.5625rem;
+    display: flex;
+    flex-flow: column;
+}
+
+.profile-card__cover-image {
+    width: 326px;
+    height: 140px;
+    position: relative;
+    align-self: center;
+}
+
+img[alt="bg-pattern-card"] {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-card__profile-image {
+    width: 96px;
+    height: 96px;
+    position: absolute;
+    border-radius: 50%;
+    border: 5px solid var(--PROFILE-PIC-STROKE-CLR);
+    left: 50%;
+    top: 92px;
+    transform: translateX(-50%);
+    overflow: hidden;
+}
+
+img[alt="image-victor"] {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-card__general-info {
+    padding: 4.5rem 0rem 1.5rem 0rem;
+}
+
+.profile-card__name-age {
+    font: var(--NAME-SHARED);
+    color: var(--NAME-CLR);
+    margin-bottom: .5rem;
+}
+
+.profile-card__name-age span {
+    font: var(--AGE-SHARED);
+    color: var(--AGE-CLR);
+    display: inline-block;
+    margin-left: .5938rem;
+}
+
+.profile-card__location {
+    font: var(--LOCATION-SHARED);
+    color: var(--LOCATION-CLR);
+}
+
+.profile-card__line {
+    width: 100%;
+    height: 1px;
+    background-color: var(--LINE-BG);
+}
+
+.profile-card__stats {
+    display: flex;
+    width: 233px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5rem 0rem 1.5rem 0rem;
+    align-self: center;
+}
+
+.profile-card__value {
+    font: var(--VALUE-SHARED);
+    color: var(--VALUE-CLR);
+    margin-bottom: .3125rem;
+}
+
+.profile-card__label {
+    font: var(--LABEL-SHARED);
+    color: var(--LABEL-CLR);
+}
+
+@media screen and (min-width: 992px) {
+    body {
+        background-size: 978px 976px, 978px 976px;
+        background-position: -285px -509px, 693px 375px;
+    }
+
+    .profile-card {
+        width: 326px;
+        margin: auto 0rem;
+    }
+
+    .profile-card__cover-image {
+        width: 350px;
+    }
+
+    .profile-card__general-info {
+        padding: 4.5rem 0rem 1.5625rem 0rem;
+    }
+
+    .profile-card__stats {
+        width: 249px;
+    }
+}

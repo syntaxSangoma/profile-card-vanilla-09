@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Nkosinathi Dhanda">
+    <meta name="description" content="A clean, responsive Profile Card component built using vanilla HTML and CSS.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card Component</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./images/Syntax-Sangoma-Favicon.png" type="image/x-icon">
+</head>
+
+<body>
+    <main class="profile-card">
+        <figure class="profile-card__cover-image">
+            <img src="./images/bg-pattern-card.svg" alt="bg-pattern-card" width="350" height="140">
+
+            <figure class="profile-card__profile-image">
+                <img src="./images/image-victor.jpg" alt="image-victor" width="96" height="96">
+                <figcaption class="offscreen">image-victor</figcaption>
+            </figure>
+
+            <figcaption class="offscreen">bg-pattern-card</figcaption>
+        </figure>
+
+        <div class="profile-card__general-info">
+            <h1 class="profile-card__name-age center nowrap">
+                Victor Crest <span>26</span>
+            </h1>
+
+            <p class="profile-card__location center">London</p>
+        </div>
+
+        <div class="profile-card__line"></div>
+
+        <div class="profile-card__stats">
+            <div class="profile-card__stat">
+                <h2 class="profile-card__value center">80K</h2>
+                <p class="profile-card__label center">Followers</p>
+            </div>
+
+            <div class="profile-card__stat">
+                <h2 class="profile-card__value center">803K</h2>
+                <p class="profile-card__label center">Likes</p>
+            </div>
+
+            <div class="profile-card__stat">
+                <h2 class="profile-card__value center">1.4K</h2>
+                <p class="profile-card__label center">Photos</p>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
